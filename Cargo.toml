@@ -1,10 +1,10 @@
 [package]
-name = "cli_demo"
+name = "cli"
 version = "0.1.0"
 edition = "2021"
 authors = ["binghu <hqf0330@gamil.com>"]
 description = ""
-license = ""
+license = "MIT OR Apache-2.0"
 repository = ""
 readme = "README.md"
 keywords = ["rust", "cli", "template"]
@@ -27,6 +27,7 @@ name = "cli_demo"
 path = "src/main.rs"
 
 [dependencies]
+clap = { version = "4.4.18", features = ["derive"] }
 
 [dev-dependencies]
 # Add development dependencies here if needed
